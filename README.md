@@ -63,7 +63,6 @@ A multi-purpose Discord bot where **every feature is a self-contained module** t
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 
 **Backend & Frameworks**
 
@@ -97,20 +96,3 @@ A multi-purpose Discord bot where **every feature is a self-contained module** t
 - Expanding into **Docker** and **cloud containers** for deployment
 - **Next up for Xylo:** more feature modules, then a **Next.js** web dashboard for logs and configuration
 - **Long-term:** grow into a versatile full-stack developer while keeping backend as my core strength
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tommasofatticcioni&show_icons=true&theme=tokyonight&hide_title=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tommasofatticcioni&layout=compact&theme=tokyonight&langs_count=8" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=tommasofatticcioni&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tommasofatticcioni&theme=tokyo-night&area=true&hide_border=true" alt="Contribution Graph" />
-</p>
