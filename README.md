@@ -6,8 +6,8 @@
 
 I build clean, modular, type-safe backends — and I'm always shipping something new.
 
-<a href="mailto:fatticcionitommaso@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+<a href="mailto:tommasofatticcioni@proton.me">
+  <img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://github.com/tommasofatticcioni">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -24,15 +24,14 @@ I'm a software developer in training, currently enrolled at **[ITS ICT Academy P
 
 I care most about **well-structured, maintainable code**: clear architecture, strong typing, and systems that are easy to extend. Right now I'm channeling that into **Xylo**, a multi-guild Discord bot built feature-by-feature as self-contained modules.
 
-- 🎯 **Open to:** internships and junior backend / software developer roles
-- 🌱 **Currently building:** [Xylo](https://github.com/tommasofatticcioni/Xylo) — a modular, multi-tenant Discord bot
-- 💬 **Reach me:** `fatticcionitommaso@gmail.com` · Discord `0x746f6d6d757a`
+- 🌱 **Currently building:** **Ishizue**
+- 💬 **Reach me:** `tommasofatticcioni@proton.me` · Discord `0x746f6d6d757a`
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### 🎫 [Xylo](https://github.com/tommasofatticcioni/Xylo) — Modular Multi-Guild Discord Bot
+### 🎫 Xylo — Modular Multi-Guild Discord Bot
 
 A multi-purpose Discord bot where **every feature is a self-contained module** that owns its own commands, events and **per-guild** settings. One instance serves many servers, each configured independently — multi-tenant from day one.
 
@@ -49,6 +48,24 @@ A multi-purpose Discord bot where **every feature is a self-contained module** t
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
   <img src="https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+### 🃏 [Reversky](https://github.com/tommasofatticcioni/gruppo-07-reversky) — Digital Horror Trading Card Game
+
+A fully digital horror collectible card game built by **Group 07 (Downfall)** for the ITS *Laboratorio Integrato*, a cross-course team of web, design and software developers. I worked on it as part of the **Software Developer** team.
+
+- 🌐 **Web portal** — public site, login, game portal, Arena and back-office in **Next.js**
+- 🔌 **REST API** — **Spring Boot** backend for users, credits, cards, packs, decks, friendships, trades, challenges and notifications
+- 🎮 **Game engine** — a standalone **Java** engine that simulates matches, called only by the API
+- 🐳 **One-command setup** — the whole stack (PostgreSQL, API, engine, web, mail catcher) runs with **Docker Compose**
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
@@ -69,6 +86,7 @@ A multi-purpose Discord bot where **every feature is a self-contained module** t
 ![Node.js](https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/spring%20boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
